@@ -1,0 +1,6 @@
+train: "D:\\kaifangxingketi\\test\\dataset\\images\\train"
+val: "D:\\kaifangxingketi\\test\\dataset\\images\\val"
+test: "D:\\kaifangxingketi\\test\\dataset\\images\\test"
+
+nc: 2
+names: ['flat','good']

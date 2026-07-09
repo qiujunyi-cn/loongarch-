@@ -1,0 +1,10 @@
+# YOLOv5n 居中数据集配置 — 夹片居中裁剪版
+path: D:/vmvare/final-test (3)/final-test/dataset_centered
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: flat    # 缺陷
+  1: good    # 线
