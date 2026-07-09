@@ -1,0 +1,9 @@
+path: D:/vmvare/final-test (3)/yolov5/datasets/defect
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: flat
+  1: good
